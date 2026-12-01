@@ -30,7 +30,7 @@
 | 下载渠道 | 链接 | 说明 |
 |---|---|---|
 | **GitHub Releases（官方直链）** | [点击前往 Releases 下载](../../releases/latest) | 海外/科学上网推荐，直链高速下载 |
-| **国内网盘分流（123云盘 / 夸克 / 百度）** | `https://pan.xunlei.com/s/VP7kk742MffCpAJ8WUmji2IwA1?pwd=hx2n` | 国内免代理高速下载 |
+| **国内网盘** | `https://pan.xunlei.com/s/VP7kk742MffCpAJ8WUmji2IwA1?pwd=hx2n` | 国内免代理高速下载 |
 
 ### 文件校验（v1.0.0）
 - 文件名：`AlienFingerprintBrowser-Setup-1.0.0.exe`
